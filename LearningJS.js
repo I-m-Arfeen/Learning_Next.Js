@@ -3,6 +3,7 @@ let playerHealth = 100;
 let level = 5;
 let coins = 50;
 let isAlive = true;
+let canFightBoss;
 
 const inventory = ["Sword", "Bow", "Health Potion", "Shield"];
 
@@ -29,5 +30,17 @@ let damage = 25;
 player.health = player.health - damage;
 console.log(`Player took ${damage} damage!`);
 console.log(`Current Health: ${player.health}`);
-console.log(`Continue?`);
-console.log("Not Sure how to take Input");
+
+if (player.health <= 50) {
+    console.log("Warning: Player health is low!");
+    canFightBoss = false;
+} else {
+    console.log("Player is healthy enough to fight the boss.");
+    canFightBoss = true;
+}
+
+if (canFightBoss === true){
+    console.log(`Continue to Boss?`);
+    console.log("Not Sure how to take Input");
+};
+

@@ -1,3 +1,12 @@
+This is a Next Js Project where I am trying to learn Next Js and Java Script. - Arfeen
+
+
+
+
+
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
 ## Getting Started
