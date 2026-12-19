@@ -16,31 +16,39 @@ const player = {
     inventory: inventory
 };
 
-console.log("=== Player Information ===");
-console.log(`Name: ${player.name}`);
-console.log(`Health: ${player.health}`);
-console.log(`Level: ${player.level}`);
-console.log(`Coins: ${player.coins}`);
+function print(a) {
+    console.log(a);
+}
 
-console.log("=== Inventory ===");
-console.log(player.inventory);
+function displayPlayerInfo(){
+    print("=== Player Information ===");
+    print(`Name: ${player.name}`);
+    print(`Health: ${player.health}`);
+    print(`Level: ${player.level}`);
+    print(`Coins: ${player.coins}`);
 
-console.log("=== Battle Status ===");
+    print("=== Inventory ===");
+    print(player.inventory);
+};
+
+displayPlayerInfo();
+
+print("=== Battle Status ===");
 let damage = 25;
 player.health = player.health - damage;
-console.log(`Player took ${damage} damage!`);
-console.log(`Current Health: ${player.health}`);
+print(`Player took ${damage} damage!`);
+print(`Current Health: ${player.health}`);
 
 if (player.health <= 50) {
-    console.log("Warning: Player health is low!");
+    print("Warning: Player health is low!");
     canFightBoss = false;
 } else {
-    console.log("Player is healthy enough to fight the boss.");
+    print("Player is healthy enough to fight the boss.");
     canFightBoss = true;
 }
 
 if (canFightBoss === true){
-    console.log(`Continue to Boss?`);
-    console.log("Not Sure how to take Input");
+    print(`Continue to Boss?`);
+    print("Not Sure how to take Input");
 };
 
